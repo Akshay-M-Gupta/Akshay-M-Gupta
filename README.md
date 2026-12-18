@@ -73,10 +73,10 @@
 
 <div align="center">
 
-![Akshay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akshay-M-Gupta&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![Akshay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akshay-M-Gupta&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay-M-Gupta&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=Akshay-M-Gupta&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=Akshay-M-Gupta&theme=tokyonight&hide_border=true)
 
 ![Top Contributed Repos](https://github-contributor-stats.vercel.app/api?username=Akshay-M-Gupta&limit=5&theme=tokyonight&combine_all_contributions=true&hide_border=true)
 
