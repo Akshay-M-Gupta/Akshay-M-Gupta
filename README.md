@@ -6,7 +6,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshay-m-gupta-bb5579410/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mguptaakshay@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=Akshay-M-Gupta&label=Profile%20Views&color=38bdf8&style=for-the-badge)](https://github.com/Akshay-M-Gupta)
 
 </div>
 
