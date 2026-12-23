@@ -1,89 +1,76 @@
-<div align="center">
+# Akshay M Gupta
 
-# Hi there, I'm Akshay M Gupta 👋
+**Computer Engineering Student · Full-Stack Developer · Applied AI & ML Projects**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer+(MERN+%26+Next.js);B.Tech+CE+Student+%40+Silver+Oak+University;Building+AI-Powered+%26+Full-Stack+Web+Apps)](https://git.io/typing-svg)
+I build web applications and research prototypes around practical problems — from daily habit tracking to food demand forecasting, cybersecurity and healthcare scheduling.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshay-m-gupta-bb5579410/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mguptaakshay@gmail.com)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/akshay-m-gupta-bb5579410/) · [Email](mailto:mguptaakshay@gmail.com) · [Repositories](https://github.com/Akshay-M-Gupta?tab=repositories)
 
 ---
 
-### 💫 About Me
-- 🎓 Pursuing **B.Tech in Computer Engineering** at **Silver Oak University**, Ahmedabad (2023–2027) — CGPA: **8.42/10**
-- 💼 Completed two internships at **Depple Soft Tech** (**Jr. React Frontend Developer Intern** & **MERN Stack Web Developer Intern**)
-- 🚀 Built full-stack & AI-powered applications including **AI Habit Tracker**, **FacultyPulse**, **BloodConnect**, and my **Developer Portfolio**
-- 🧠 Certified in **NPTEL: Introduction to Algorithms and Analysis**
-- 📫 Reach me at **mguptaakshay@gmail.com**
+## What I'm building
 
----
+| Focus | My project work |
+| :--- | :--- |
+| **Full-stack development** | React interfaces, Express APIs, MongoDB and authentication |
+| **Python backend development** | Django web applications and Flask JSON REST APIs |
+| **Applied machine learning** | Reproducible forecasting and classification prototypes with scikit-learn |
+| **Software design** | UI/UX wireframes, UML, ER and data-flow diagrams |
 
-### 🚀 Featured Projects
-| Project | Description | Stack |
+## Research lab
+
+Three projects exploring real-world problem statements through educational, reproducible prototypes.
+
+| Project | Research question | Stack |
 | :--- | :--- | :--- |
-| **[AI Habit Tracker](https://github.com/Akshay-M-Gupta/Ai-habit-Tracker)** | Full-stack habit tracker with daily streaks, JWT auth & Google Gemini AI suggestions | React, Node.js, Express, MongoDB, Tailwind CSS |
-| **[BloodConnect](https://github.com/Akshay-M-Gupta/BloodConnect-)** | Blood donation management platform (Frontend + Backend & MongoDB) | TypeScript, React, Node.js, Express, MongoDB, Tailwind CSS |
-| **[Developer Portfolio](https://github.com/Akshay-M-Gupta/Portfolio)** | Personal developer portfolio website | Next.js, React, TypeScript, Tailwind CSS, Netlify |
-| **[React Quiz App](https://github.com/Akshay-M-Gupta/React)** | Interactive React quiz application | React, JavaScript, Bootstrap, HTML5, CSS3 |
-| **[UI/UX System Modelling](https://github.com/Akshay-M-Gupta/UI-And-UX-design-figma)** | UML, ER, DFD diagrams and domain wireframes | Figma, System Design |
+| **[FoodWise](https://github.com/Akshay-M-Gupta/-Food-Demand-Prediction-and-Waste-Management-)** | How can food demand forecasts help canteens plan meals and reduce surplus? | Python · Django · ML |
+| **[PhishGuard](https://github.com/Akshay-M-Gupta/PhishGuard-Smart-phishing-link-detection-and-risk-awareness.)** | Can URL patterns help learners understand phishing risk without visiting a link? | Python · Django · ML |
+| **[MediSlot](https://github.com/Akshay-M-Gupta/MediSlot-A-smart-appointment-scheduling-and-no-show-awareness.)** | How can simulated appointment data illustrate no-show forecasting? | Python · Flask · REST API · ML |
+
+These repositories include synthetic demonstration data, model comparisons and documented evaluation methods. They are research prototypes, not validated production decision systems.
+
+## Application portfolio
+
+| Project | Purpose | Stack |
+| :--- | :--- | :--- |
+| **[AI Habit Tracker](https://github.com/Akshay-M-Gupta/Ai-habit-Tracker)** | Habit management, streaks and optional Gemini coaching | React · Express · MongoDB · JWT |
+| **[BloodConnect](https://github.com/Akshay-M-Gupta/BloodConnect-)** | Blood donation coordination application concept | MERN · TypeScript · Tailwind CSS |
+| **[Developer Portfolio](https://github.com/Akshay-M-Gupta/Portfolio)** | Personal portfolio project | Next.js · TypeScript · Tailwind CSS |
+| **[React Quiz App](https://github.com/Akshay-M-Gupta/React)** | Frontend quiz project for React practice | React · JavaScript · Bootstrap |
+| **[UI/UX System Modelling](https://github.com/Akshay-M-Gupta/UI-And-UX-design-figma)** | Application wireframes and system diagrams | Figma · UML · ER · DFD |
+
+FacultyPulse — an anonymous faculty feedback system — is another full-stack project in my portfolio.
+
+> **Repository note:** BloodConnect, Developer Portfolio and React Quiz App currently contain project configuration; their complete application source needs to be restored before they can be built from GitHub.
+
+## How I approach a project
+
+```mermaid
+flowchart LR
+  A["Understand the problem"] --> B["Design the workflow"]
+  B --> C["Build the application"]
+  C --> D["Test and document"]
+```
+
+## Technical toolkit
+
+| Area | Technology |
+| :--- | :--- |
+| Languages & markup | JavaScript, TypeScript, Python, Java, C, C++, PHP, HTML5, CSS3 |
+| Frontend | React, Next.js, Tailwind CSS, Bootstrap |
+| Backend | Node.js, Express.js, Django, Flask, Laravel, REST API |
+| Data & AI | MongoDB, MySQL, scikit-learn, Google Gemini API |
+| Authentication | JWT |
+| Design & developer tools | Figma, Git, GitHub |
+| Hosting | Netlify, Vercel, Render |
+
+## Education & experience
+
+- **B.Tech in Computer Engineering** — Silver Oak University, Ahmedabad · 2023–2027 · CGPA: **8.42/10**
+- **Depple Soft Tech** — Jr. React Frontend Developer Intern and MERN Stack Web Developer Intern
+- **NPTEL certification** — Introduction to Algorithms and Analysis
 
 ---
 
-### 💻 Tech Stack
-
-**Languages**
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-**Frameworks & Libraries**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-**Databases & Auth / AI**
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
-**Tools, Design & Hosting**
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-
-![Akshay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akshay-M-Gupta&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay-M-Gupta&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Akshay-M-Gupta&theme=tokyonight&hide_border=true)
-
-
-</div>
-
----
-
-<div align="center">
-
-![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
+**Open to entry-level software development opportunities.**  
+Let's connect: [LinkedIn](https://www.linkedin.com/in/akshay-m-gupta-bb5579410/) · [mguptaakshay@gmail.com](mailto:mguptaakshay@gmail.com)
