@@ -1,5 +1,11 @@
 # Akshay M Gupta
 
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer+(MERN+%26+Next.js);B.Tech+CE+Student+%40+Silver+Oak+University;Building+AI-Powered+%26+Full-Stack+Web+Apps)](https://git.io/typing-svg)
+
+</div>
+
 **Computer Engineering Student · Full-Stack Developer · Applied AI & ML Projects**
 
 I build web applications and research prototypes around practical problems — from daily habit tracking to food demand forecasting, cybersecurity and healthcare scheduling.
@@ -69,6 +75,20 @@ flowchart LR
 - **B.Tech in Computer Engineering** — Silver Oak University, Ahmedabad · 2023–2027 · CGPA: **8.42/10**
 - **Depple Soft Tech** — Jr. React Frontend Developer Intern and MERN Stack Web Developer Intern
 - **NPTEL certification** — Introduction to Algorithms and Analysis
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+![Akshay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akshay-M-Gupta&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay-M-Gupta&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Akshay-M-Gupta&theme=tokyonight&hide_border=true)
+
+
+</div>
 
 ---
 
