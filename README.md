@@ -78,19 +78,5 @@ flowchart LR
 
 ---
 
-## GitHub activity
-
-<div align="center">
-
-![Akshay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akshay-M-Gupta&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay-M-Gupta&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Akshay-M-Gupta&theme=tokyonight&hide_border=true)
-
-
-</div>
-
----
-
 **Open to entry-level software development opportunities.**  
 Let's connect: [LinkedIn](https://www.linkedin.com/in/akshay-m-gupta-bb5579410/) · [mguptaakshay@gmail.com](mailto:mguptaakshay@gmail.com)
