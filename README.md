@@ -77,7 +77,6 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Akshay-M-Gupta&theme=tokyonight&hide_border=true)
 
-![Top Contributed Repos](https://github-contributor-stats.vercel.app/api?username=Akshay-M-Gupta&limit=5&theme=tokyonight&combine_all_contributions=true&hide_border=true)
 
 </div>
 
